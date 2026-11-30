@@ -1,0 +1,160 @@
+{
+  "status": "completed",
+  "selection_metric": "seg_map50_95",
+  "best_hyperparameters": {
+    "optimizer": "SGD",
+    "batch": 8,
+    "lr0": 0.0030292526001368947,
+    "momentum": 0.9208591014938847,
+    "weight_decay": 1.1576182342480793e-05,
+    "degrees": 0.0,
+    "translate": 0.1,
+    "scale": 0.5,
+    "shear": 0.0,
+    "perspective": 0.0,
+    "fliplr": 0.5,
+    "flipud": 0.0,
+    "mosaic": 0.5,
+    "mixup": 0.1
+  },
+  "trials": [
+    {
+      "trial_index": 1,
+      "hyperparameters": {
+        "lr0": 0.0019004375238737149,
+        "optimizer": "SGD",
+        "momentum": 0.9389860599711799,
+        "weight_decay": 3.088756750799268e-05,
+        "batch": 8,
+        "degrees": 10.0,
+        "mosaic": 0.5,
+        "mixup": 0.1,
+        "trial_seed": 43
+      },
+      "validation_metrics": {
+        "metrics/precision(B)": 0.834692090214929,
+        "metrics/recall(B)": 0.7372679577078591,
+        "metrics/mAP50(B)": 0.7894900109327828,
+        "metrics/mAP50-95(B)": 0.660870053538711,
+        "metrics/precision(M)": 0.8207272282788123,
+        "metrics/recall(M)": 0.725773858365054,
+        "metrics/mAP50(M)": 0.7655380396069661,
+        "metrics/mAP50-95(M)": 0.5746912954069923,
+        "fitness": 1.2355613489457031,
+        "seg_map50_95": 0.5746912954069923,
+        "seg_map50": 0.7655380396069661,
+        "seg_precision": 0.8207272282788123,
+        "seg_recall": 0.725773858365054,
+        "precision": 0.8207272282788123,
+        "recall": 0.725773858365054,
+        "box_map50_95": 0.660870053538711,
+        "box_map50": 0.7894900109327828,
+        "box_precision": 0.834692090214929,
+        "box_recall": 0.7372679577078591,
+        "speed_milliseconds_per_image": {
+          "preprocess": 0.9183246798206872,
+          "inference": 1.4389121495333936,
+          "loss": 0.0006766009009684596,
+          "postprocess": 0.8626295257870576
+        }
+      },
+      "selection_metric": "seg_map50_95",
+      "selection_value": 0.5746912954069923,
+      "run_directory": "D:\\Ecohaznet\\runs\\training\\medical_waste\\20260912T045100_639093Z\\tuning\\trial_001",
+      "best_checkpoint": "D:\\Ecohaznet\\runs\\training\\medical_waste\\20260912T045100_639093Z\\tuning\\trial_001\\weights\\best.pt",
+      "error": null
+    },
+    {
+      "trial_index": 2,
+      "hyperparameters": {
+        "lr0": 0.0030292526001368947,
+        "optimizer": "SGD",
+        "momentum": 0.9208591014938847,
+        "weight_decay": 1.1576182342480793e-05,
+        "batch": 8,
+        "degrees": 0.0,
+        "mosaic": 0.5,
+        "mixup": 0.1,
+        "trial_seed": 44
+      },
+      "validation_metrics": {
+        "metrics/precision(B)": 0.8643878198784501,
+        "metrics/recall(B)": 0.7476880597384374,
+        "metrics/mAP50(B)": 0.8091166192477895,
+        "metrics/mAP50-95(B)": 0.674907850256459,
+        "metrics/precision(M)": 0.849208165986283,
+        "metrics/recall(M)": 0.7357797589936242,
+        "metrics/mAP50(M)": 0.7828193995548619,
+        "metrics/mAP50-95(M)": 0.5885188788119035,
+        "fitness": 1.2634267290683625,
+        "seg_map50_95": 0.5885188788119035,
+        "seg_map50": 0.7828193995548619,
+        "seg_precision": 0.849208165986283,
+        "seg_recall": 0.7357797589936242,
+        "precision": 0.849208165986283,
+        "recall": 0.7357797589936242,
+        "box_map50_95": 0.674907850256459,
+        "box_map50": 0.8091166192477895,
+        "box_precision": 0.8643878198784501,
+        "box_recall": 0.7476880597384374,
+        "speed_milliseconds_per_image": {
+          "preprocess": 1.1208475597108096,
+          "inference": 1.4675807545844421,
+          "loss": 0.000738352371311673,
+          "postprocess": 0.8557640359988206
+        }
+      },
+      "selection_metric": "seg_map50_95",
+      "selection_value": 0.5885188788119035,
+      "run_directory": "D:\\Ecohaznet\\runs\\training\\medical_waste\\20260912T045100_639093Z\\tuning\\trial_002",
+      "best_checkpoint": "D:\\Ecohaznet\\runs\\training\\medical_waste\\20260912T045100_639093Z\\tuning\\trial_002\\weights\\best.pt",
+      "error": null
+    },
+    {
+      "trial_index": 3,
+      "hyperparameters": {
+        "lr0": 0.0015996959971844046,
+        "optimizer": "SGD",
+        "momentum": 0.9359223535506884,
+        "weight_decay": 0.00025272601368720517,
+        "batch": 16,
+        "degrees": 0.0,
+        "mosaic": 0.75,
+        "mixup": 0.1,
+        "trial_seed": 45
+      },
+      "validation_metrics": {
+        "metrics/precision(B)": 0.8424189427926716,
+        "metrics/recall(B)": 0.7161031601033896,
+        "metrics/mAP50(B)": 0.780309245612142,
+        "metrics/mAP50-95(B)": 0.6498422083824997,
+        "metrics/precision(M)": 0.8285764477516402,
+        "metrics/recall(M)": 0.7053907516784074,
+        "metrics/mAP50(M)": 0.7554011961061978,
+        "metrics/mAP50-95(M)": 0.5664099441420327,
+        "fitness": 1.2162521525245324,
+        "seg_map50_95": 0.5664099441420327,
+        "seg_map50": 0.7554011961061978,
+        "seg_precision": 0.8285764477516402,
+        "seg_recall": 0.7053907516784074,
+        "precision": 0.8285764477516402,
+        "recall": 0.7053907516784074,
+        "box_map50_95": 0.6498422083824997,
+        "box_map50": 0.780309245612142,
+        "box_precision": 0.8424189427926716,
+        "box_recall": 0.7161031601033896,
+        "speed_milliseconds_per_image": {
+          "preprocess": 0.931424091381189,
+          "inference": 1.6162291450310926,
+          "loss": 0.0003480096911271185,
+          "postprocess": 0.853810626513056
+        }
+      },
+      "selection_metric": "seg_map50_95",
+      "selection_value": 0.5664099441420327,
+      "run_directory": "D:\\Ecohaznet\\runs\\training\\medical_waste\\20260912T045100_639093Z\\tuning\\trial_003",
+      "best_checkpoint": "D:\\Ecohaznet\\runs\\training\\medical_waste\\20260912T045100_639093Z\\tuning\\trial_003\\weights\\best.pt",
+      "error": null
+    }
+  ]
+}

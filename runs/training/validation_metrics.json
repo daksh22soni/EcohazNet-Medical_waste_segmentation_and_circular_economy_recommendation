@@ -1,0 +1,30 @@
+{
+  "metrics/precision(B)": 0.9428154375370936,
+  "metrics/recall(B)": 0.9027837454336425,
+  "metrics/mAP50(B)": 0.9229157094643208,
+  "metrics/mAP50-95(B)": 0.7974214610375451,
+  "metrics/precision(M)": 0.9221649533391909,
+  "metrics/recall(M)": 0.8831302508309475,
+  "metrics/mAP50(M)": 0.8887789679784227,
+  "metrics/mAP50-95(M)": 0.6769416609471638,
+  "fitness": 1.4743631219847089,
+  "seg_map50_95": 0.6769416609471638,
+  "seg_map50": 0.8887789679784227,
+  "seg_precision": 0.9221649533391909,
+  "seg_recall": 0.8831302508309475,
+  "precision": 0.9221649533391909,
+  "recall": 0.8831302508309475,
+  "box_map50_95": 0.7974214610375451,
+  "box_map50": 0.9229157094643208,
+  "box_precision": 0.9428154375370936,
+  "box_recall": 0.9027837454336425,
+  "speed_milliseconds_per_image": {
+    "preprocess": 0.9127538594611985,
+    "inference": 1.4331787469584658,
+    "loss": 0.0006500519169989345,
+    "postprocess": 0.8336058843882967
+  },
+  "selection_metric": "seg_map50_95",
+  "selection_value_from_training": 0.67892,
+  "selected_epoch": 100
+}

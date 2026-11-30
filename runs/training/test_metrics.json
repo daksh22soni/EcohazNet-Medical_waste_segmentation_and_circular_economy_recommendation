@@ -1,0 +1,29 @@
+{
+  "metrics/precision(B)": 0.9612507181287037,
+  "metrics/recall(B)": 0.9247703632500494,
+  "metrics/mAP50(B)": 0.9450706924674247,
+  "metrics/mAP50-95(B)": 0.8236287063274542,
+  "metrics/precision(M)": 0.9422731935314628,
+  "metrics/recall(M)": 0.9062027454274542,
+  "metrics/mAP50(M)": 0.9165834262950306,
+  "metrics/mAP50-95(M)": 0.7096054159021461,
+  "fitness": 1.5332341222296004,
+  "seg_map50_95": 0.7096054159021461,
+  "seg_map50": 0.9165834262950306,
+  "seg_precision": 0.9422731935314628,
+  "seg_recall": 0.9062027454274542,
+  "precision": 0.9422731935314628,
+  "recall": 0.9062027454274542,
+  "box_map50_95": 0.8236287063274542,
+  "box_map50": 0.9450706924674247,
+  "box_precision": 0.9612507181287037,
+  "box_recall": 0.9247703632500494,
+  "speed_milliseconds_per_image": {
+    "preprocess": 0.9217675432690119,
+    "inference": 1.5410162629938289,
+    "loss": 0.0007409688506668569,
+    "postprocess": 0.8823330795704983
+  },
+  "split": "test",
+  "test_image_count": 1445
+}
