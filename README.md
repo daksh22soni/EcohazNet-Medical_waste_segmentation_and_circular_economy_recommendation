@@ -185,15 +185,6 @@ Each phase module also has its own `main()` for standalone demonstration.
 
 ---
 
-## Known Limitations
-
-- Source-group overlap between partitions inflates the reported metrics (see the caveat above).
-- Hazard categories, contamination rules, and environmental factors are configured assumptions, not validated measurements.
-- The MWKB spreadsheet is required for Phases 5 to 7 and is not included in this archive; place it alongside the dataset's `master_data.yaml` or pass `--mwkb-path`.
-- Several scripts contain hardcoded local paths and need adjusting for your machine.
-
----
-
 ## Documentation
 
 - `Document/Research Paper.pdf`: concise paper describing the method, dataset audit, and results
@@ -201,14 +192,8 @@ Each phase module also has its own `main()` for standalone demonstration.
 
 ## Authors
 
-Daksh Soni, Priyanshu Nayak, Sanika Khandelwal, and Gaurav Paliwal. SVKM's NMIMS, Indore Campus.
-
-Faculty mentor: Dr. Gaurav Paliwal, School of Technology Management & Engineering (STME).
+Daksh Soni, Priyanshu Nayak, Sanika Khandelwal
 
 ## Acknowledgements
 
 Built on [Ultralytics YOLOv8](https://github.com/ultralytics/ultralytics). Dataset lineage includes MedBin (Xu et al.). Hazard categories follow WHO healthcare-waste guidance.
-
-## License
-
-No license file was included in the archive. Add one (for example MIT) before publishing.
